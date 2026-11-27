@@ -9,3 +9,21 @@ body{background:#fafafa;font:15px/1.5 -apple-system,BlinkMacSystemFont,system-ui
 
 /* Classic fitness overview */
 body[data-page=fitness] header{display:none}#app[data-page=fitness] h1{margin:30px 0 32px}.fitness-home{width:100%;min-height:44px;background:white;border-radius:12px;margin-bottom:8px}#app[data-page=fitness] .fitness-panel{padding:18px;margin:12px 0;border-radius:17px}.fitness-panel h2{font-size:23px;margin:12px 0 18px}.fitness-week{margin-bottom:15px;flex-wrap:nowrap}.fitness-week button{min-width:34px;min-height:43px;font-size:19px}.fitness-week small{font-size:12px;text-align:center;color:#666}.fitness-panel .fitness-day{display:block;width:100%;text-align:left;padding:14px 12px;margin:0 0 14px;border-radius:12px;background:white;min-height:72px}.fitness-day strong{display:block;font-size:15px;line-height:1.4}.fitness-day small{display:block;margin-top:6px;font-size:12px;color:#666}.fitness-cardio,.fitness-weight{width:100%;min-height:44px;border-radius:10px}.fitness-cardio{margin-top:10px;background:#171717!important}.fitness-weight{margin-top:10px;background:white}@media(max-width:360px){#app[data-page=fitness] .fitness-panel{padding:12px}.fitness-week small{font-size:11px}}
+
+body[data-page=rewards] header{display:none}.reward-panel{padding:18px}.reward-balance{font-size:32px;font-weight:750;line-height:1.4}.reward-item{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:center}.reward-icon{background:#eee;border-radius:14px;display:grid;place-items:center;height:62px;font-size:26px}.reward-item button{width:100%;min-height:44px;background:white}.reward-item p{margin:10px 0 18px}.reward-item button:disabled{color:#777;opacity:.7}.reward-panel h3{margin-top:20px}
+
+/* V3.2.5: restore original V2 reward proportions; scoped to Rewards only. */
+body[data-page=rewards] .reward-panel{padding:20px 22px;border-radius:18px;margin-top:16px;font-size:16px;line-height:1.5}
+.reward-panel .reward-balance{font-size:38px;font-weight:700;line-height:1.25;margin-top:4px}
+.reward-panel small{font-size:13px;color:#666}
+.reward-panel .reward-coin{width:64px;height:64px;font-size:30px}
+.reward-panel .reward-item{grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:0 2px}
+.reward-panel .reward-icon{height:64px;width:64px;border-radius:14px;font-size:28px}
+.reward-panel .reward-item b{font-size:16px;font-weight:700;overflow-wrap:break-word}
+.reward-panel .reward-item p{margin:12px 0 8px;line-height:1.6}
+.reward-panel .reward-item button{width:100%;min-height:48px;padding:12px 8px;border-radius:12px;font-size:15px;line-height:1.4}
+.reward-panel .reward-item button:disabled{opacity:.65;color:#555}
+.reward-panel hr{margin:20px 0;border-color:#e5e5e5}
+.reward-panel h3{font-size:17px;margin:22px 0 10px}
+.reward-panel h3+p{margin:0 0 16px}
+@media(max-width:360px){body[data-page=rewards] .reward-panel{padding:16px 14px}.reward-panel .reward-item{grid-template-columns:56px minmax(0,1fr);gap:10px}.reward-panel .reward-icon{width:56px;height:56px}.reward-panel .reward-balance{font-size:34px}}
